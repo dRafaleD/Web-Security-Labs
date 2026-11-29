@@ -67,6 +67,7 @@ The goal is to understand how web applications communicate before studying vulne
 - [Day 54 — Response Contract Regression Tests](labs/54-response-contract-regression-tests/notes.md)
 - [Day 55 — Nested Response Contracts and Projection](labs/55-nested-response-contracts-and-projection/notes.md)
 - [Day 56 — Collection Response Contracts and Item Validation](labs/56-collection-response-contracts-and-item-validation/notes.md)
+- [Day 57 — Collection Pagination and Response Bounds](labs/57-collection-pagination-and-response-bounds/notes.md)
 
 ## Learning path
 
@@ -141,6 +142,7 @@ Amaç güvenlik açıklarını incelemeden önce web uygulamalarının nasıl il
 - [Gün 54 — Yanıt Sözleşmesi Regresyon Testleri](labs/54-response-contract-regression-tests/notes.tr.md)
 - [Gün 55 — İç İçe API Yanıt Sözleşmeleri ve Alan Projeksiyonu](labs/55-nested-response-contracts-and-projection/notes.tr.md)
 - [Gün 56 — Liste Yanıtı Sözleşmeleri ve Öğe Doğrulama](labs/56-collection-response-contracts-and-item-validation/notes.tr.md)
+- [Gün 57 — Liste Sayfalama ve Yanıt Sınırları](labs/57-collection-pagination-and-response-bounds/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -150,8 +152,7 @@ Amaç güvenlik açıklarını incelemeden önce web uygulamalarının nasıl il
 
 Güvenlik testlerini yalnızca sahibi olduğunuz uygulamalarda, kasıtlı olarak savunmasız eğitim hedeflerinde veya test etmek için açık izin aldığınız sistemlerde gerçekleştirin.
 
-
 ## Latest lab
 
-- **Day 56 — Collection Response Contracts and Item Validation**
-- [English notes](labs/56-collection-response-contracts-and-item-validation/notes.md) · [Türkçe notlar](labs/56-collection-response-contracts-and-item-validation/notes.tr.md) · [Python exercise](labs/56-collection-response-contracts-and-item-validation/collection_contract.py)
+- **Day 57 — Collection Pagination and Response Bounds**
+- [English notes](labs/57-collection-pagination-and-response-bounds/notes.md) · [Türkçe notlar](labs/57-collection-pagination-and-response-bounds/notes.tr.md) · [Exercise](labs/57-collection-pagination-and-response-bounds/pagination.py)
