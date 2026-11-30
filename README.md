@@ -68,6 +68,7 @@ The goal is to understand how web applications communicate before studying vulne
 - [Day 55 — Nested Response Contracts and Projection](labs/55-nested-response-contracts-and-projection/notes.md)
 - [Day 56 — Collection Response Contracts and Item Validation](labs/56-collection-response-contracts-and-item-validation/notes.md)
 - [Day 57 — Collection Pagination and Response Bounds](labs/57-collection-pagination-and-response-bounds/notes.md)
+- [Day 58 — Tenant-Scoped Keyset Pagination](labs/58-tenant-scoped-keyset-pagination/notes.md)
 
 ## Learning path
 
@@ -143,6 +144,7 @@ Amaç güvenlik açıklarını incelemeden önce web uygulamalarının nasıl il
 - [Gün 55 — İç İçe API Yanıt Sözleşmeleri ve Alan Projeksiyonu](labs/55-nested-response-contracts-and-projection/notes.tr.md)
 - [Gün 56 — Liste Yanıtı Sözleşmeleri ve Öğe Doğrulama](labs/56-collection-response-contracts-and-item-validation/notes.tr.md)
 - [Gün 57 — Liste Sayfalama ve Yanıt Sınırları](labs/57-collection-pagination-and-response-bounds/notes.tr.md)
+- [Gün 58 — Kiracı Kapsamlı Anahtar Tabanlı Sayfalama](labs/58-tenant-scoped-keyset-pagination/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -154,5 +156,5 @@ Güvenlik testlerini yalnızca sahibi olduğunuz uygulamalarda, kasıtlı olarak
 
 ## Latest lab
 
-- **Day 57 — Collection Pagination and Response Bounds**
-- [English notes](labs/57-collection-pagination-and-response-bounds/notes.md) · [Türkçe notlar](labs/57-collection-pagination-and-response-bounds/notes.tr.md) · [Exercise](labs/57-collection-pagination-and-response-bounds/pagination.py)
+- **Day 58 — Tenant-Scoped Keyset Pagination**
+- [English notes](labs/58-tenant-scoped-keyset-pagination/notes.md) · [Türkçe notlar](labs/58-tenant-scoped-keyset-pagination/notes.tr.md) · [Exercise](labs/58-tenant-scoped-keyset-pagination/keyset.py) · [Regression tests](labs/58-tenant-scoped-keyset-pagination/test_lab.py)
