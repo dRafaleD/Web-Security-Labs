@@ -70,6 +70,7 @@ The goal is to understand how web applications communicate before studying vulne
 - [Day 57 — Collection Pagination and Response Bounds](labs/57-collection-pagination-and-response-bounds/notes.md)
 - [Day 58 — Tenant-Scoped Keyset Pagination](labs/58-tenant-scoped-keyset-pagination/notes.md)
 - [Day 59 — Pagination Cursor Scope Validation](labs/59-pagination-cursor-scope-validation/notes.md)
+- [Day 60 — Pagination Stable Order and Tie Breakers](labs/60-pagination-stable-order-and-tie-breakers/notes.md)
 
 ## Learning path
 
@@ -147,6 +148,7 @@ Amaç güvenlik açıklarını incelemeden önce web uygulamalarının nasıl il
 - [Gün 57 — Liste Sayfalama ve Yanıt Sınırları](labs/57-collection-pagination-and-response-bounds/notes.tr.md)
 - [Gün 58 — Kiracı Kapsamlı Anahtar Tabanlı Sayfalama](labs/58-tenant-scoped-keyset-pagination/notes.tr.md)
 - [Gün 59 — Sayfalama Cursor Kapsamı Doğrulama](labs/59-pagination-cursor-scope-validation/notes.tr.md)
+- [Gün 60 — Sayfalamada Kararlı Sıra ve Eşitlik Anahtarı](labs/60-pagination-stable-order-and-tie-breakers/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -158,5 +160,5 @@ Güvenlik testlerini yalnızca sahibi olduğunuz uygulamalarda, kasıtlı olarak
 
 ## Latest lab
 
-- **Day 59 — Pagination Cursor Scope Validation**
-- [English notes](labs/59-pagination-cursor-scope-validation/notes.md) · [Türkçe notlar](labs/59-pagination-cursor-scope-validation/notes.tr.md) · [Exercise](labs/59-pagination-cursor-scope-validation/lab.py) · [Regression tests](labs/59-pagination-cursor-scope-validation/test_lab.py)
+- **Day 60 — Pagination Stable Order and Tie Breakers**
+- [English notes](labs/60-pagination-stable-order-and-tie-breakers/notes.md) · [Türkçe notlar](labs/60-pagination-stable-order-and-tie-breakers/notes.tr.md) · [Exercise](labs/60-pagination-stable-order-and-tie-breakers/lab.py) · [Regression tests](labs/60-pagination-stable-order-and-tie-breakers/test_lab.py)
