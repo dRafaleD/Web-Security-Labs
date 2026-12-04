@@ -71,6 +71,8 @@ The goal is to understand how web applications communicate before studying vulne
 - [Day 58 — Tenant-Scoped Keyset Pagination](labs/58-tenant-scoped-keyset-pagination/notes.md)
 - [Day 59 — Pagination Cursor Scope Validation](labs/59-pagination-cursor-scope-validation/notes.md)
 - [Day 60 — Pagination Stable Order and Tie Breakers](labs/60-pagination-stable-order-and-tie-breakers/notes.md)
+- [Day 61 — Pagination Snapshot Revisions](labs/61-pagination-snapshot-revisions/notes.md)
+- [Day 62 — Pagination Page Contract](labs/62-pagination-page-contract/notes.md)
 
 ## Learning path
 
@@ -149,6 +151,8 @@ Amaç güvenlik açıklarını incelemeden önce web uygulamalarının nasıl il
 - [Gün 58 — Kiracı Kapsamlı Anahtar Tabanlı Sayfalama](labs/58-tenant-scoped-keyset-pagination/notes.tr.md)
 - [Gün 59 — Sayfalama Cursor Kapsamı Doğrulama](labs/59-pagination-cursor-scope-validation/notes.tr.md)
 - [Gün 60 — Sayfalamada Kararlı Sıra ve Eşitlik Anahtarı](labs/60-pagination-stable-order-and-tie-breakers/notes.tr.md)
+- [Gün 61 — Sayfalama snapshot sürümleri](labs/61-pagination-snapshot-revisions/notes.tr.md)
+- [Gün 62 — Sayfalama yanıt sözleşmesi](labs/62-pagination-page-contract/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -160,5 +164,5 @@ Güvenlik testlerini yalnızca sahibi olduğunuz uygulamalarda, kasıtlı olarak
 
 ## Latest lab
 
-- **Day 60 — Pagination Stable Order and Tie Breakers**
-- [English notes](labs/60-pagination-stable-order-and-tie-breakers/notes.md) · [Türkçe notlar](labs/60-pagination-stable-order-and-tie-breakers/notes.tr.md) · [Exercise](labs/60-pagination-stable-order-and-tie-breakers/lab.py) · [Regression tests](labs/60-pagination-stable-order-and-tie-breakers/test_lab.py)
+- **Day 62 — Pagination Page Contract**
+- [English notes](labs/62-pagination-page-contract/notes.md) · [Türkçe notlar](labs/62-pagination-page-contract/notes.tr.md) · [Exercise and checks](labs/62-pagination-page-contract/lab.py)
